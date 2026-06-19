@@ -1,0 +1,8 @@
+opencv-python
+eel
+mediapipe==0.10.9
+pyautogui
+comtypes
+pycaw
+screen-brightness-control
+protobuf
